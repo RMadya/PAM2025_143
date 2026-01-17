@@ -1,0 +1,93 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources FAILED
+.\gradlew : 
+At line:1 char:1
++ .\gradlew 
+assembleDebug 
+--console=plain 2>&1 
+| Out-File -FilePath 
+"bu ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (:String   
+ ) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+FAILURE: Build 
+failed with an 
+exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:mergeDebug
+Resources'.
+> 
+java.io.IOException: 
+Unable to delete 
+directory 'C:\Users\L
+ENOVO\OneDrive - 
+Universitas 
+Muhammadiyah 
+Yogyakarta\SEMETER 5\
+PAM\BeanByte\app\buil
+d\intermediates\merge
+d_res_blame_folder\de
+bug\mergeDebugResourc
+es\out'
+    Failed to delete 
+some children. This 
+might happen because 
+a process has files 
+open or has its 
+working directory 
+set in the target 
+directory.
+    - C:\Users\LENOVO
+\OneDrive - 
+Universitas 
+Muhammadiyah 
+Yogyakarta\SEMETER 5\
+PAM\BeanByte\app\buil
+d\intermediates\merge
+d_res_blame_folder\de
+bug\mergeDebugResourc
+es\out\multi-v2
+    - C:\Users\LENOVO
+\OneDrive - 
+Universitas 
+Muhammadiyah 
+Yogyakarta\SEMETER 5\
+PAM\BeanByte\app\buil
+d\intermediates\merge
+d_res_blame_folder\de
+bug\mergeDebugResourc
+es\out\single
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to 
+get more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at ht
+tps://help.gradle.org
+.
+
+BUILD FAILED in 1s
+4 actionable tasks: 1 executed, 3 up-to-date

@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">BeanByte</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title">Selamat Datang di BeanByte</string>
+    <string name="onboarding_subtitle">Nikmati kopi favoritmu tanpa antre!</string>
+    <string name="btn_mulai">Mulai</string>
+    
+    <!-- Authentication -->
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Konfirmasi Password</string>
+    <string name="nama">Nama Lengkap</string>
+    <string name="nomor_hp">Nomor HP (Opsional)</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="belum_punya_akun">Belum punya akun?</string>
+    <string name="sudah_punya_akun">Sudah punya akun?</string>
+    <string name="daftar_disini">Daftar di sini</string>
+    <string name="masuk_disini">Masuk di sini</string>
+    
+    <!-- Menu -->
+    <string name="menu_kopi">Menu Kopi</string>
+    <string name="cari_menu">Cari menu...</string>
+    <string name="semua_kategori">Semua</string>
+    <string name="kategori_espresso">Espresso</string>
+    <string name="kategori_cold_brew">Cold Brew</string>
+    <string name="kategori_manual_brew">Manual Brew</string>
+    <string name="detail_menu">Detail Menu</string>
+    <string name="asal_biji">Asal Biji</string>
+    <string name="flavor_notes">Flavor Notes</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="harga">Harga</string>
+    <string name="tambah_ke_keranjang">Tambah ke Keranjang</string>
+    <string name="pesan_langsung">Pesan Langsung</string>
+    
+    <!-- Cart -->
+    <string name="keranjang">Keranjang</string>
+    <string name="keranjang_kosong">Keranjang Anda kosong</string>
+    <string name="keranjang_kosong_desc">Ayo tambahkan minuman favoritmu!</string>
+    <string name="total">Total</string>
+    <string name="lanjut_checkout">Lanjut ke Checkout</string>
+    <string name="hapus">Hapus</string>
+    
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="ringkasan_pesanan">Ringkasan Pesanan</string>
+    <string name="metode_pengambilan">Metode Pengambilan</string>
+    <string name="dine_in">Dine in</string>
+    <string name="take_away">Take Away</string>
+    <string name="alamat">Alamat</string>
+    <string name="masukkan_alamat">Masukkan alamat pengambilan</string>
+    <string name="metode_pembayaran">Metode Pembayaran</string>
+    <string name="bayar_di_tempat">Bayar di Tempat</string>
+    <string name="transfer_bank">Transfer Bank</string>
+    <string name="konfirmasi_pesanan">Konfirmasi Pesanan</string>
+    
+    <!-- Order History -->
+    <string name="riwayat_pesanan">Riwayat Pesanan</string>
+    <string name="tidak_ada_pesanan">Belum ada pesanan</string>
+    <string name="status_menunggu">Menunggu</string>
+    <string name="status_diproses">Diproses</string>
+    <string name="status_siap_diambil">Siap Diambil</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="waktu_pesan">Waktu Pesan</string>
+    <string name="total_harga">Total Harga</string>
+    
+    <!-- Profile -->
+    <string name="profil">Profil</string>
+    <string name="edit_profil">Edit Profil</string>
+    <string name="logout">Keluar</string>
+    <string name="konfirmasi_logout">Apakah Anda yakin ingin keluar?</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+    
+    <!-- Admin -->
+    <string name="dashboard_admin">Dashboard Admin</string>
+    <string name="kelola_menu">Kelola Menu</string>
+    <string name="kelola_pesanan">Kelola Pesanan</string>
+    <string name="tambah_menu">Tambah Menu</string>
+    <string name="edit_menu">Edit Menu</string>
+    <string name="hapus_menu">Hapus Menu</string>
+    <string name="update_status">Update Status</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    
+    <!-- Messages -->
+    <string name="berhasil_login">Berhasil masuk</string>
+    <string name="berhasil_register">Berhasil mendaftar, silakan login</string>
+    <string name="berhasil_logout">Berhasil keluar</string>
+    <string name="berhasil_tambah_keranjang">Berhasil ditambahkan ke keranjang</string>
+    <string name="berhasil_pesan">Pesanan berhasil dibuat</string>
+    <string name="gagal">Gagal</string>
+    <string name="loading">Memuat...</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_cart">Keranjang</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_profile">Profil</string>
+</resources>
